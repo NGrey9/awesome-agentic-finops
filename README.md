@@ -122,6 +122,7 @@ Skills and plugins that turn an AI coding assistant into a cost operator.
 - [admin-aicapitalist/claude-code-vernier](https://github.com/admin-aicapitalist/claude-code-vernier) `vendor` - Claude Code plugin that forecasts a subagent's cost before it starts and asks first when the run would push the five-hour or weekly plan window past a set share, or a session past a USD cap on API keys; also a status line with plan usage and per-agent spend from local transcripts. For Claude Code users on plans or API keys.
 - [77eggsdotcom/pricing-packs (skills)](https://github.com/77eggsdotcom/pricing-packs/tree/main/skills) `vendor` - MIT agent skills for Claude Code, Cursor and Codex that estimate a repo's cost economics from its manifests and author pricing packs.
 - [RunMargin Pricing](https://github.com/jihwankim128/runmargin/tree/main/skills/runmargin-pricing) `vendor` - Agent skill for AI app teams that estimates LLM cost per task from token rates, retries and tool fees, then calculates a free-tier quota per account for a target margin.
+- [lahavi/outseen-cost-approval](https://github.com/lahavi/outseen-cost-approval) `vendor` - Claude plugin that estimates the cost of AWS launches before Claude runs them and asks first when an estimate is over a monthly limit; also prices AWS CLI commands, Terraform plans and CloudFormation templates on request. For people who let Claude work in their AWS account.
 
 ### Evals & benchmarks
 
